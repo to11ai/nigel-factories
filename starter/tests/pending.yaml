@@ -1,0 +1,8 @@
+task:
+  title: Open the rooftop garden on Saturday
+gates:
+  proposal: { payload: { hours: "09:00-12:00" } }
+expect:
+  path: [proposal, review]
+  state: waiting
+  stage: review

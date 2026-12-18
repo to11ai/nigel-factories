@@ -1,0 +1,10 @@
+schema: v1
+name: garden
+process:
+  start: proposal
+  stages:
+    proposal:
+      signal: {}
+    review:
+      needs: proposal
+      approval: { who: approver, subject: task.results.proposal.payload }
